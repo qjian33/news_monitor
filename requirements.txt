@@ -1,0 +1,7 @@
+streamlit>=1.33
+requests>=2.31
+pandas>=2.0
+plotly>=5.20
+python-dotenv>=1.0
+vaderSentiment>=3.3.2
+snownlp>=0.12.3
